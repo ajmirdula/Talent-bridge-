@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore this TalentBridge opportunity and find application details.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TalentBridge">
+  <meta property="og:title" content="Opportunity details | TalentBridge">
+  <meta property="og:description" content="Explore this TalentBridge opportunity and find application details.">
+  <meta property="og:url" content="https://talentbridge.in/opportunity.html">
+  <meta property="og:image" content="https://talentbridge.in/assets/images/opportunity-feature.webp">
+  <title>Opportunity details | TalentBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Red+Hat+Mono:wght@500&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1&icon_names=apps,arrow_back,arrow_forward,calendar_today,campaign,celebration,check_circle,chat,close,emoji_events,expand_more,favorite,gavel,groups,info,location_on,mail,mic,movie,music_note,open_in_new,person_add,photo_camera,schedule,search_off,star,stars,theater_comedy,workspace_premium,auto_awesome,menu&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="opportunity-detail-page">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html#home" aria-label="TalentBridge home">
+        <span class="brand-mark material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+        <span class="brand-name">TalentBridge</span>
+      </a>
+      <div class="nav-links" id="primary-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#talents">Talent</a>
+        <a href="index.html#opportunities">Opportunities</a>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-cta" href="index.html#opportunities">Join now</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="opportunity-page" data-opportunity-page>
+    <div class="detail-shell page-width">
+      <div class="detail-topline">
+        <a class="detail-back" href="index.html#opportunities"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>Back to Opportunities</a>
+        <span class="detail-type-tag" data-opportunity-field="type"></span>
+      </div>
+
+      <section class="opportunity-not-found" data-opportunity-not-found role="status" hidden>
+        <span class="not-found-icon material-symbols-outlined" aria-hidden="true">search_off</span>
+        <h2>Opportunity not found</h2>
+        <p>That opportunity may have been removed or the link may be incorrect.</p>
+        <a class="detail-button detail-button-primary" href="index.html#opportunities">Browse opportunities</a>
+      </section>
+
+      <div class="opportunity-content" data-opportunity-content hidden>
+        <div class="closed-banner" data-opportunity-closed role="status" hidden><span class="material-symbols-outlined" aria-hidden="true">info</span><span>This opportunity is closed. Applications are no longer being accepted.</span></div>
+        <section class="detail-hero" aria-labelledby="detail-title">
+          <div class="detail-hero-copy">
+            <span class="detail-deadline"><span class="material-symbols-outlined" aria-hidden="true">schedule</span><span>Apply before <time data-opportunity-field="deadline"></time></span></span>
+            <h1 id="detail-title" data-opportunity-field="title"></h1>
+            <p class="detail-organiser"><span class="organiser-mark material-symbols-outlined" aria-hidden="true">celebration</span><span>Organised by <strong data-opportunity-field="organiser"></strong></span></p>
+          </div>
+          <figure class="detail-art-frame"><img src="assets/images/opportunity-feature.webp" alt="Illustration of performers dancing beneath a disco ball and stage lights"></figure>
+        </section>
+
+        <section class="detail-quick-info" aria-label="Quick event details">
+          <article class="detail-info-card info-place"><h2><span class="info-icon material-symbols-outlined" aria-hidden="true">location_on</span>Place</h2><p data-opportunity-field="venue"></p><p class="detail-muted" data-opportunity-field="city"></p><a class="map-link" data-map-link target="_blank" rel="noopener noreferrer"><span>View on map</span><span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a></article>
+          <article class="detail-info-card info-date"><h2><span class="info-icon material-symbols-outlined" aria-hidden="true">calendar_today</span>Date and timing</h2><p data-opportunity-field="date"></p><p class="detail-muted"><time data-opportunity-field="startTime"></time>–<time data-opportunity-field="endTime"></time></p></article>
+          <article class="detail-info-card info-organiser"><h2><span class="info-icon material-symbols-outlined" aria-hidden="true">groups</span>Conducted by</h2><p data-opportunity-field="organiser"></p><p class="detail-muted">Event organiser</p></article>
+          <article class="detail-info-card info-mode"><h2><span class="info-icon material-symbols-outlined" aria-hidden="true">theater_comedy</span>Mode</h2><p data-opportunity-field="mode"></p><p class="detail-muted">Opportunity format</p></article>
+        </section>
+
+        <section class="detail-panel detail-about" aria-labelledby="about-opportunity-heading"><h2 id="about-opportunity-heading">About this opportunity</h2><p data-opportunity-field="about"></p></section>
+
+        <section class="detail-panel rules-panel" aria-labelledby="rules-heading">
+          <div class="rules-heading"><span class="material-symbols-outlined" aria-hidden="true">gavel</span><h2 id="rules-heading">Rules and regulations</h2></div>
+          <ol class="numbered-rules" data-opportunity-rules></ol>
+        </section>
+
+        <section class="benefits-section" aria-labelledby="benefits-heading">
+          <div class="benefits-title-row"><h2 id="benefits-heading">Benefits and prizes</h2><span class="benefit-type-badge"><span class="material-symbols-outlined" aria-hidden="true">stars</span><span data-benefit-type></span></span></div>
+          <div class="benefits-grid">
+            <article class="detail-benefit-card prizes-card" data-prizes-card><h3><span class="benefit-card-icon material-symbols-outlined" aria-hidden="true">emoji_events</span>Prizes</h3><ul data-opportunity-prizes></ul></article>
+            <article class="detail-benefit-card recognition-card"><h3><span class="benefit-card-icon material-symbols-outlined" aria-hidden="true">workspace_premium</span>Recognition and benefits</h3><ul data-recognition-benefits></ul></article>
+          </div>
+        </section>
+
+        <section class="detail-panel how-apply-panel" aria-labelledby="how-apply-heading">
+          <div class="how-apply-heading-row"><h2 id="how-apply-heading">How to apply</h2><span class="last-date">Last date: <time data-opportunity-field="deadline"></time></span></div>
+          <ol class="apply-steps" data-how-to-apply></ol>
+        </section>
+
+        <section id="apply-contact" class="contact-panel" aria-labelledby="contact-heading">
+          <div class="contact-intro"><h2 id="contact-heading">Contact details for applying</h2><p>Reach out to the event coordinator directly or submit your application below.</p></div>
+          <dl class="contact-grid">
+            <div><dt>Contact person</dt><dd data-opportunity-field="contactPerson"></dd></div>
+            <div><dt>Phone</dt><dd><a data-contact-phone></a></dd></div>
+            <div><dt>Email</dt><dd><a data-contact-email></a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a data-contact-whatsapp></a></dd></div>
+          </dl>
+          <div class="contact-actions">
+            <span class="detail-button detail-button-primary" data-apply-control><span>Apply now</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></span>
+            <a class="detail-button detail-button-whatsapp" data-whatsapp-button target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">chat</span>Chat on WhatsApp</a>
+            <a class="detail-button detail-button-email" data-email-button><span class="material-symbols-outlined" aria-hidden="true">mail</span>Email organiser</a>
+          </div>
+        </section>
+
+        <section class="more-opportunities" aria-labelledby="more-opportunities-heading"><h2 id="more-opportunities-heading">More opportunities</h2><div class="more-opportunities-grid" data-more-opportunities></div></section>
+      </div>
+    </div>
+    <div class="mobile-apply-bar" data-mobile-apply-bar hidden><span class="detail-button detail-button-primary" data-apply-control><span>Apply now</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></span></div>
+  </main>
+
+  <footer id="footer" class="site-footer home-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-brand-column">
+          <a class="footer-brand" href="index.html#home"><span class="footer-brand-mark material-symbols-outlined" aria-hidden="true">auto_awesome</span><span>TalentBridge</span></a>
+          <p>Discover hidden talent</p>
+          <div class="footer-stickers" aria-hidden="true"><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">favorite</span><span class="material-symbols-outlined">auto_awesome</span></div>
+        </div>
+        <div><h2>Quick links</h2><ul class="footer-list"><li><a href="index.html#home">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#talents">Talent</a></li><li><a href="index.html#opportunities">Opportunities</a></li></ul></div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="mailto:support@talentbridge.in">support@talentbridge.in</a>
+          <a class="footer-contact" href="https://wa.me/?text=Hello%20TalentBridge%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">chat</span>Chat on WhatsApp</a>
+          <div class="footer-socials" aria-label="Social media">
+            <a class="social-instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a class="social-youtube" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            <a class="social-linkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          </div>
+        </div>
+        <div><h2>Legal</h2><ul class="footer-list"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+      </div>
+      <p class="removal-note">To request removal of a profile, email us at <a href="mailto:support@talentbridge.in">support@talentbridge.in</a></p>
+      <p class="copyright">© 2026 TalentBridge. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

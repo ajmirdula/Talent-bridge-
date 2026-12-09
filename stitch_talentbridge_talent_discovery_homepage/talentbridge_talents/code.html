@@ -1,0 +1,649 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talents — TalentBridge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-purple': '#5B35D5',
+        'on-electric-purple': '#FFFFFF',
+        'coral': '#FF6B6B',
+        'on-coral': '#202033',
+        'golden-yellow': '#FFC857',
+        'on-golden-yellow': '#202033',
+        'soft-white': '#F8F7FF',
+        'on-soft-white': '#202033',
+        'dark-charcoal': '#202033',
+        'on-dark-charcoal': '#F8F7FF',
+        'purple-tint': '#EDE8FF',
+        'on-purple-tint': '#202033',
+        'coral-tint': '#FFE5E5',
+        'on-coral-tint': '#202033',
+        'yellow-tint': '#FFF2D6',
+        'on-yellow-tint': '#202033',
+        'navy': '#1A2B56',
+        'on-navy': '#FFFFFF',
+        'cream': '#FFFDF5',
+        'on-cream': '#1A2B56',
+        'lilac': '#E8DDFF',
+        'on-lilac': '#1A2B56',
+        'mint': '#D4F5E9',
+        'on-mint': '#1A2B56',
+        'peach': '#FFD8BE',
+        'on-peach': '#1A2B56',
+        'peach-detail': '#FFE0CC',
+        'on-peach-detail': '#1A2B56',
+        'baby-blue': '#D6EFFF',
+        'on-baby-blue': '#1A2B56',
+        'butter': '#FFF3C4',
+        'on-butter': '#1A2B56',
+        'blush-pink': '#FFD6E0',
+        'on-blush-pink': '#1A2B56',
+        'muted-grey': '#565469',
+        'bio-grey': '#555466',
+        'footer-blue': '#CFE3FF',
+        'footer-navy': '#0B1F3A',
+        'light-primary': '#430ABE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B35D5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#AE2F34',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF6B6B',
+        'light-on-secondary-container': '#202033',
+        'light-tertiary': '#553C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFC857',
+        'light-on-tertiary-container': '#202033',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F7FF',
+        'light-on-background': '#202033',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DDD8E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F7FF',
+        'light-surface-container': '#F1EBF9',
+        'light-surface-container-high': '#ECE6F3',
+        'light-surface-container-highest': '#E6E0ED',
+        'light-on-surface': '#202033',
+        'light-surface-variant': '#E6DFF4',
+        'light-on-surface-variant': '#484555',
+        'light-outline': '#797586',
+        'light-outline-variant': '#CAC3D7',
+        'light-inverse-surface': '#202033',
+        'light-inverse-on-surface': '#F8F7FF',
+        'light-inverse-primary': '#CBBEFF',
+        'dark-primary': '#CBBEFF',
+        'dark-on-primary': '#330099',
+        'dark-primary-container': '#5B35D5',
+        'dark-on-primary-container': '#D2C6FF',
+        'dark-secondary': '#FFB3B0',
+        'dark-on-secondary': '#68000F',
+        'dark-secondary-container': '#901822',
+        'dark-on-secondary-container': '#FF9E9B',
+        'dark-tertiary': '#F4BE4E',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#725200',
+        'dark-on-tertiary-container': '#FCC555',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14121B',
+        'dark-on-background': '#E6E0ED',
+        'dark-surface': '#14121B',
+        'dark-surface-dim': '#14121B',
+        'dark-surface-bright': '#3A3842',
+        'dark-surface-container-lowest': '#0F0D16',
+        'dark-surface-container-low': '#1C1A24',
+        'dark-surface-container': '#201E28',
+        'dark-surface-container-high': '#2B2932',
+        'dark-surface-container-highest': '#36333D',
+        'dark-on-surface': '#E6E0ED',
+        'dark-surface-variant': '#484555',
+        'dark-on-surface-variant': '#CAC3D7',
+        'dark-outline': '#938EA0',
+        'dark-outline-variant': '#484555',
+        'dark-inverse-surface': '#E6E0ED',
+        'dark-inverse-on-surface': '#312F39',
+        'dark-inverse-primary': '#623EDC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Rubik"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Rubik"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['58px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Rubik:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-lilac text-navy font-body antialiased selection:bg-peach selection:text-navy">
+  <div class="min-h-[1024px] flex flex-col bg-lilac text-on-lilac" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Rounded Navigation Bar -->
+    <header class="sticky top-4 z-50 max-w-7xl w-full mx-auto px-gutter-lg pt-gutter-md">
+      <nav aria-label="Primary navigation" class="flex items-center justify-between gap-gutter-md bg-light-surface text-navy border-2 border-navy rounded-full px-gutter-lg py-gutter-sm shadow-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy rounded-full">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-butter border-2 border-navy text-navy">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+          </span>
+          <span class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">TalentBridge</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#talents-grid" class="font-body text-label-lg text-navy hover:opacity-75 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Talent</span>
+          </a>
+          <a href="#filters" class="font-body text-label-lg text-navy hover:opacity-75 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Categories</span>
+          </a>
+          <a href="#footer" class="font-body text-label-lg text-navy hover:opacity-75 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Opportunities</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-nav-cta -->
+          <a href="#talents-grid" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-md border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-md">Join now</span>
+          </a>
+          <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-cream text-navy border-2 border-navy">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+
+        <!-- 1. Heading & Subtitle -->
+        <div class="flex flex-col items-center text-center gap-gutter-sm">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-navy">
+            Talents
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-muted-grey text-pretty max-w-prose">
+            Meet emerging singers, dancers, actors, anchors, and photographers across India.
+          </p>
+        </div>
+
+        <!-- 2. Filter Chips Row -->
+        <div id="filters" class="flex flex-wrap items-center justify-center gap-gutter-md" role="group" aria-label="Filter talents by skill">
+          <button type="button" data-filter="All" aria-pressed="true" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">All</span>
+          </button>
+          <button type="button" data-filter="Singing" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">Singing</span>
+          </button>
+          <button type="button" data-filter="Dancing" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">Dancing</span>
+          </button>
+          <button type="button" data-filter="Acting" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">Acting</span>
+          </button>
+          <button type="button" data-filter="Anchoring" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">Anchoring</span>
+          </button>
+          <button type="button" data-filter="Photography" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+            <span data-design-text-token="label-lg">Photography</span>
+          </button>
+        </div>
+
+        <!-- 3. Grid of 9 Talent Cards -->
+        <div id="talents-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-gutter-lg">
+
+          <!-- Card 1: Ananya Rao (Featured - Mint) -->
+          <article data-skill="Singing" data-component-id="card-talent-mint" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-mint border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ZuY_amnc3ZjF7361JJXrWOxDA0lm0KF4MnIG59ephoQ9IOStpZLsWLy92NxQUBxPHnSRjc6YNkpChHsDh3NXH_BaEGLaar8kYoYyTlEQUSQ1bKIC6PomtVXcQ9QCHO4RF9cd1pkzQVv8Sxmw400-WI9_l46L2DMbX8rwJtxPwyEHboE15dYBl0765f-E5O1n78r_6-vyAWrPZv_cuWjiwEjTxDIJxS66Bu-EkPh5aj5HcqdJqQ" alt="Ananya Rao singing in a studio" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+                <span aria-label="Featured talent" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-butter text-navy border-2 border-navy absolute top-3 right-3 shadow-sm">
+                  <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Featured</span>
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Ananya Rao</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Singing</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Mumbai</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Indie acoustic vocalist blending Hindustani melodies with soul.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 2: Rohan Kulkarni (Peach) -->
+          <article data-skill="Dancing" data-component-id="card-talent-peach" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-peach border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJd4jtpvzQHF-rlhW4hVACGonTWC9PGIRDXVdTawa3Vb_DZuyIWlkVQvGEAdrE5TRWTS5d7z_fWHN_rl14W4egASt_1IdH8kEdZ2i9ABKoTqYbH_Zw7JCnKGmpa76LnAVuq4YRCLwWfnvZxK3f4S1flR2ipxUsobPLQJXzfCq6H5MCYVLJGejG4g0Z8vmw7leSI45UmZpIiKsIybu6s8qSDtQ2dEk-1HHNjdMlgR5lMLczVUHWjm9LWvbUiQ" alt="Rohan Kulkarni in a dance studio" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Rohan Kulkarni</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Dancing</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Pune</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Contemporary and hip-hop choreographer for stage and music videos.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 3: Meera Nair (Baby Blue) -->
+          <article data-skill="Acting" data-component-id="card-talent-blue" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-baby-blue border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCndkcT0t7dFqwxw_9JM6e7nYzNjmTwXz0ym7Ay5k6biwyVeJtIvxHBqq3rFhyQd7UcT5q-y7KqRYe2OfHqIoIGI9rgj4OMt_Uh0jFEsNFlFr9fD5eaByTIBfJwnrUXG9IaFEHHqjeu5ER1hBKp9RiCbLCxmATvbD_EYgJwYyNUE4jwfceAmp_2e_vd6pxoHlQwF-vBsQVQHhT_Vo7P1Q8zTZNZEEIxNw4uDK6ANFBOL4LCN6Lembx4DzQBBFc" alt="Meera Nair smiling in a rehearsal space" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Meera Nair</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Acting</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Kochi</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Bilingual theatre performer and indie short-film lead.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 4: Aarav Sharma (Butter) -->
+          <article data-skill="Singing" data-component-id="card-talent-butter" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-butter border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAWw6P4xELA8y_6BvOOG4T7qh2UVDSXKKs7Q0bdDHCUGA7a9tAFGehH0iYruMSR92ixXbjd50K3xqQQ068MwdaGyijzhOQcALO1VmB6QNVQPGjBfBdwcvXM8jnzVhgAuQcndrRW9Yuwatij5XQn12-kqkbgfxtvtgLgfGMokm3xUgxNWzCP9URcFPYPBZ5IYJ5WDb0Z0FL_F0nz6GH5sBLBKAmQiHXsahZF_RlPnK2WQy6sVp6ECS6BMxIlQ" alt="Aarav Sharma with an acoustic guitar" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Aarav Sharma</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Singing</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Delhi</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Acoustic singer-songwriter crafting warm Hindi folk-pop sets.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 5: Kabir Mehta (Featured - Blush Pink) -->
+          <article data-skill="Photography" data-component-id="card-talent-blush" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-blush-pink border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFwYau1pblM0PRMs3rzQT4geNEWmEqd8g0VUEkJuuxz236j3mBocK4RDHAdAtdnmmVdDxjUqwiRdRu1LTef4SuvF6rokSIt43t32kz9UhYnxgxWZA46aqrtk1en4aim1yG6nN6_9kcPgX2zQqWa89Ci4lDliTt5PP3FYsho-lF83OqLLBXvn6u4nHW4T8W00iGLLFrybDwAH5tIYwTCG1shMbN--nJ5InvYBxwsICVDjCTK4AnoySvZ0c" alt="Kabir Mehta holding a mirrorless camera" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+                <span aria-label="Featured talent" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-butter text-navy border-2 border-navy absolute top-3 right-3 shadow-sm">
+                  <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Featured</span>
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Kabir Mehta</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Photography</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Jaipur</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Editorial portrait and live festival photographer with natural light.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 6: Diya Verma (Cream) -->
+          <article data-skill="Anchoring" data-component-id="card-talent-cream" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-cream border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjkK9jcvw-PReST7WijdutdvwxbMr9mfY9yeYN0WjEI92eR9_0QhDwzQP1PTacr7JvNuR4NAnA25_EYc7HbicdtJIsa6ziWGKVp2eKvvsR6va_BdDQwAl2Jv8uGxzTqXPjk2phCRoClw8U8VR4sKWX8zUtBLRYrDQktK8FuGDAYagjtTGD3NZ74kLT55TR12Vxse2Md5mGM8BE5uEyrOOQf6ECWvx70RNLGjGfdGse8QME1YE7lA" alt="Diya Verma holding a stage microphone" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Diya Verma</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Anchoring</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Bengaluru</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Energetic bilingual host for college fests, panels, and launches.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 7: Tara Sen (Mint) -->
+          <article data-skill="Dancing" data-component-id="card-talent-mint" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-mint border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUashMCraqAqPewsRlc-AI1RV6pYjWFvAhbfjXFIfkMY2D0IRx9r7sCriX6RTVKWxs7YF16FilrRw1_r35IbM5SEjB-1m70F57O0umWOlNLXdmoN_Q2G0oz7ZqW4vtaU9HlWB0Shhkp50wZGKlOd_22Iu-osGDX0GVNXIIUB3O29MLBEiUdldKCafZDZEwdX2klklbdZeUirNHxdApAW0hmmUhpXQIKO1IxVCyEqafopIPhNCC3Q" alt="Tara Sen dancing in a sunlit studio" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Tara Sen</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Dancing</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Kolkata</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Classical-contemporary fusion dancer for live cultural showcases.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 8: Siddharth Iyer (Peach) -->
+          <article data-skill="Acting" data-component-id="card-talent-peach" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-peach border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAffcMMMdO2l-c43gpXK2cDnadlM2NQlNLKaa71JTXoJ0Ssmxnr5DQzTMS60FzhIL7iY1KUnwNtGDK-6xipA5N0J5eQEhy_24o6MnqfdrXYN2ECn9l5XHKl42Cj7foYrW9AQecvVy3yXuJpevFraT2DamOxMSK3bXtrzefGJG6EXqOoQvEyXYc64zjUH7eMHD8CSJfVmbajHK6McTJQvYfdxXZBVtakNxENu4SVBpQagc2b9GnV" alt="Siddharth Iyer smiling in a studio" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Siddharth Iyer</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Acting</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Chennai</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Stage actor and voice artist for commercial and digital stories.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 9: Naina Joshi (Baby Blue) -->
+          <article data-skill="Photography" data-component-id="card-talent-blue" data-component-type="card" data-component-variant="action" class="talent-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-baby-blue border-2 border-navy">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuViwvL9T2Y1vRHRi1djADF0web0J5tfLWkwtCWGRhACFFaF7nxuhjGeIcV58uGNNzDTv97SmX3dmgel3fM4mLTRzlbgGipg9VC0vgO0vQHO0MxyIe1P7muOumoRCj4iSWLS26FwHCaoqPqlDF29CL24cmXTU9N6cYi3DlRMVAG6JeA-mz2aHseJwpqLpPao_DvYjOTSZgiwkKZSXxQ8jMn_KqfPIPIClme3I1u9_7M1-efYMDcP5JlbTch2U" alt="Naina Joshi holding a camera" class="w-full h-52 object-cover object-top rounded-lg border-2 border-navy">
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">Naina Joshi</h2>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface text-navy border-2 border-navy font-body text-label-sm" data-design-text-token="label-sm">Photography</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md text-bio-grey" data-design-text-token="label-md">Hyderabad</p>
+                <p class="font-body text-body-md text-bio-grey text-pretty" data-design-text-token="body-md">
+                  Behind-the-scenes and candid concert photographer.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs">
+              <button type="button" data-component-id="button-view-work" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-navy text-on-navy font-body text-label-lg border-2 border-navy transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy">
+                <span data-design-text-token="label-lg">View work</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="footer" class="bg-footer-blue text-footer-navy border-t-2 border-footer-navy rounded-t-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <!-- 1. Brand Column -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="../talentbridge-home/TalentBridgeHome.html" class="flex items-center gap-gutter-sm w-fit">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-butter border-2 border-footer-navy text-footer-navy shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+              </span>
+              <span class="font-headline text-headline-sm text-footer-navy" data-design-text-token="headline-sm">TalentBridge</span>
+            </a>
+            <p class="font-body text-title-md text-footer-navy" data-design-text-token="title-md">
+              Discover hidden talent
+            </p>
+            <div class="flex items-center gap-gutter-sm" aria-hidden="true">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-butter border-2 border-footer-navy text-footer-navy shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </span>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-blush-pink border-2 border-footer-navy text-footer-navy shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+              </span>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-lilac border-2 border-footer-navy text-footer-navy shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">auto_awesome</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 2. Quick Links -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-footer-navy" data-design-text-token="title-lg">Quick links</h2>
+            <ul class="flex flex-col gap-gutter-xs font-body text-label-lg text-footer-navy">
+              <li><a href="../talentbridge-home/TalentBridgeHome.html" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">Home</a></li>
+              <li><a href="../talentbridge-about/TalentBridgeAbout.html" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">About</a></li>
+              <li><a href="../talentbridge-talents/TalentBridgeTalents.html" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">Talent</a></li>
+              <li><a href="../talentbridge-opportunities/TalentBridgeOpportunities.html" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">Opportunities</a></li>
+            </ul>
+          </div>
+
+          <!-- 3. Get in Touch -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-footer-navy" data-design-text-token="title-lg">Get in touch</h2>
+            <a href="mailto:support@talentbridge.in" class="font-body text-label-lg text-footer-navy underline decoration-2 underline-offset-4 w-fit" data-design-text-token="label-lg">
+              support@talentbridge.in
+            </a>
+            <a href="#whatsapp-chat" class="w-full md:w-fit inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-mint text-footer-navy font-body text-label-md border-2 border-footer-navy shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Chat on WhatsApp</span>
+            </a>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#instagram" aria-label="TalentBridge on Instagram" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blush-pink text-footer-navy border-2 border-footer-navy shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#youtube" aria-label="TalentBridge on YouTube" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-butter text-footer-navy border-2 border-footer-navy shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </a>
+              <a href="#linkedin" aria-label="TalentBridge on LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-lilac text-footer-navy border-2 border-footer-navy shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Legal -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-footer-navy" data-design-text-token="title-lg">Legal</h2>
+            <ul class="flex flex-col gap-gutter-xs font-body text-label-lg text-footer-navy">
+              <li><a href="#privacy-policy" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">Privacy Policy</a></li>
+              <li><a href="#terms" class="hover:underline decoration-2 underline-offset-4" data-design-text-token="label-lg">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Removal Strip -->
+        <div class="w-full rounded-md bg-blush-pink text-footer-navy border-2 border-footer-navy shadow-sm px-gutter-lg py-gutter-md text-center">
+          <p class="font-body text-label-lg text-footer-navy" data-design-text-token="label-lg">
+            To request removal of a profile, email us at <a href="mailto:support@talentbridge.in" class="underline decoration-2 underline-offset-4">support@talentbridge.in</a>
+          </p>
+        </div>
+
+        <!-- Copyright Row -->
+        <div class="border-t-2 border-footer-navy pt-gutter-lg text-center">
+          <p class="font-body text-label-md text-footer-navy" data-design-text-token="label-md">
+            © 2026 TalentBridge. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.talent-card');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const selected = chip.getAttribute('data-filter');
+
+          chips.forEach((c) => {
+            const isActive = c === chip;
+            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            c.classList.toggle('bg-navy', isActive);
+            c.classList.toggle('text-on-navy', isActive);
+            c.classList.toggle('bg-light-surface', !isActive);
+            c.classList.toggle('text-navy', !isActive);
+          });
+
+          cards.forEach((card) => {
+            const skill = card.getAttribute('data-skill');
+            const show = selected === 'All' || skill === selected;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

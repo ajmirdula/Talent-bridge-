@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TalentBridge helps emerging creators connect with real opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TalentBridge">
+  <meta property="og:title" content="TalentBridge | Discover hidden talent">
+  <meta property="og:description" content="A welcoming stage for emerging creators to share their craft and find opportunities.">
+  <meta property="og:url" content="https://talentbridge.in/">
+  <meta property="og:image" content="https://talentbridge.in/assets/images/about-mission.webp">
+  <title>TalentBridge | Discover hidden talent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Red+Hat+Mono:wght@500&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1&icon_names=apps,arrow_back,arrow_forward,calendar_today,campaign,celebration,check_circle,chat,close,emoji_events,expand_more,favorite,gavel,groups,info,location_on,mail,mic,movie,music_note,open_in_new,person_add,photo_camera,schedule,search_off,star,stars,theater_comedy,workspace_premium,auto_awesome,menu&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="TalentBridge home">
+        <span class="brand-mark material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+        <span class="brand-name">TalentBridge</span>
+      </a>
+      <div class="nav-links" id="primary-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#talents">Talent</a>
+        <a href="#opportunities">Opportunities</a>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-cta" href="#opportunities">Join now</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="home-page" aria-label="Home">
+      <div class="home-stage">
+        <div class="hero-grid page-width">
+          <div class="hero-copy">
+            <h1>Discover hidden talent</h1>
+            <p>A warm, welcoming stage where emerging singers, dancers, actors, anchors, and photographers share their craft and get booked.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#talents">See talents</a>
+              <a class="button button-secondary" href="#opportunities">See opportunities</a>
+            </div>
+          </div>
+
+          <div class="hero-collage" aria-label="Creative work across music, photography, dance, cooking and acting">
+            <span class="hero-sticker sticker-star material-symbols-outlined" aria-hidden="true">star</span>
+            <span class="hero-sticker sticker-heart material-symbols-outlined" aria-hidden="true">favorite</span>
+            <span class="hero-sticker sticker-sparkle material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+            <div class="collage-grid">
+              <div class="collage-column collage-left">
+                <figure class="image-frame frame-coral frame-microphone">
+                  <img src="assets/images/home-microphone.webp" alt="Playful studio microphone with music notes" fetchpriority="high">
+                </figure>
+                <figure class="image-frame frame-yellow frame-camera">
+                  <img src="assets/images/home-camera.webp" alt="Playful vintage camera with a sparkling lens" loading="lazy">
+                </figure>
+              </div>
+              <div class="collage-column collage-right">
+                <div class="collage-pair">
+                  <figure class="image-frame frame-purple frame-dance">
+                    <img src="assets/images/home-dance.webp" alt="Playful dance floor and disco ball" loading="lazy">
+                  </figure>
+                  <figure class="image-frame frame-yellow-tint frame-cooking">
+                    <img src="assets/images/home-cooking.webp" alt="Playful cooking pot with whisk and spoon" loading="lazy">
+                  </figure>
+                </div>
+                <figure class="image-frame frame-coral-tint frame-acting">
+                  <img src="assets/images/home-acting.webp" alt="Playful illustration of an actor on stage" loading="lazy">
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="categories" class="category-strip" aria-label="Explore talent categories">
+        <div class="category-list page-width">
+          <button class="category-chip chip-yellow" type="button" data-talent-filter="Singing" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">music_note</span><span>Singing</span></button>
+          <button class="category-chip chip-purple-tint" type="button" data-talent-filter="Dancing" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">celebration</span><span>Dancing</span></button>
+          <button class="category-chip chip-coral" type="button" data-talent-filter="Acting" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">theater_comedy</span><span>Acting</span></button>
+          <button class="category-chip chip-white" type="button" data-talent-filter="Anchoring" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">mic</span><span>Anchoring</span></button>
+          <button class="category-chip chip-yellow-tint" type="button" data-talent-filter="Photography" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">photo_camera</span><span>Photography</span></button>
+          <button class="category-chip chip-coral-tint" type="button" data-talent-filter="All" aria-pressed="false"><span class="material-symbols-outlined" aria-hidden="true">apps</span><span>More</span></button>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="how-section" aria-labelledby="how-heading">
+        <div class="page-width how-inner">
+          <h2 id="how-heading">How it works</h2>
+          <div class="step-grid">
+            <article class="step-card step-purple">
+              <header><span class="step-number">1</span><span class="step-icon material-symbols-outlined" aria-hidden="true">person_add</span></header>
+              <div><h3>Join</h3><p>Set up your free creator profile and pick the categories you shine in.</p></div>
+            </article>
+            <article class="step-card step-coral">
+              <header><span class="step-number">2</span><span class="step-icon material-symbols-outlined" aria-hidden="true">movie</span></header>
+              <div><h3>Show your work</h3><p>Upload your favorite clips, reels, and photos so your craft speaks first.</p></div>
+            </article>
+            <article class="step-card step-yellow">
+              <header><span class="step-number">3</span><span class="step-icon material-symbols-outlined" aria-hidden="true">stars</span></header>
+              <div><h3>Get discovered</h3><p>Connect directly with casting leads, event hosts, and creative teams.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-band" aria-labelledby="closing-heading">
+        <div class="closing-inner">
+          <h2 id="closing-heading">Ready to share your spark?</h2>
+          <p>Join TalentBridge today and put your voice, movement, or lens in front of people looking for fresh talent.</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="about" class="about-page" aria-label="About TalentBridge">
+      <section id="mission" class="about-mission page-width" aria-labelledby="mission-heading">
+        <div class="mission-copy">
+          <h2 id="mission-heading">Every hidden spark deserves a real stage</h2>
+          <p>TalentBridge exists so emerging singers, dancers, actors, cooks, hosts, and photographers don't need insider connections to be seen. We help independent creators share their best work and connect directly with event organisers and casting leads.</p>
+        </div>
+        <div class="mission-art-wrap">
+          <span class="mission-sticker material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+          <div class="mission-art-frame">
+            <img src="assets/images/about-mission.webp" alt="A colorful arch framing a microphone, mobile phone, and camera, representing many kinds of creative talent." loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <section id="why-use-it" class="why-section page-width" aria-labelledby="why-heading">
+        <h2 id="why-heading">Why use it</h2>
+        <div class="benefit-grid">
+          <article class="benefit-card benefit-talent">
+            <header><h3>For talents</h3><span class="benefit-icon material-symbols-outlined" aria-hidden="true">star</span></header>
+            <ul>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Build one clean showcase for your reels</span></li>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Apply to open gigs with a single tap</span></li>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Keep 100% of your creative earnings</span></li>
+            </ul>
+          </article>
+          <article class="benefit-card benefit-organiser">
+            <header><h3>For organisers</h3><span class="benefit-icon material-symbols-outlined" aria-hidden="true">campaign</span></header>
+            <ul>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Browse vetted clips by skill and city</span></li>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Message creators directly without middlemen</span></li>
+              <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Book fresh voices for live or studio events</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">FAQ</h2>
+        <div class="faq-list" data-faq-accordion>
+          <article class="faq-item faq-blue">
+            <h3><button class="faq-toggle" id="faq-question-1" type="button" aria-expanded="true" aria-controls="faq-answer-1" data-faq-toggle><span>Is it free?</span><span class="faq-chevron material-symbols-outlined" aria-hidden="true">expand_more</span></button></h3>
+            <div class="faq-panel" id="faq-answer-1" role="region" aria-labelledby="faq-question-1"><p>Yes! Creating a talent profile, uploading your clips, and applying to open opportunities on TalentBridge is completely free.</p></div>
+          </article>
+          <article class="faq-item faq-yellow">
+            <h3><button class="faq-toggle" id="faq-question-2" type="button" aria-expanded="false" aria-controls="faq-answer-2" data-faq-toggle><span>Who can join?</span><span class="faq-chevron material-symbols-outlined" aria-hidden="true">expand_more</span></button></h3>
+            <div class="faq-panel" id="faq-answer-2" role="region" aria-labelledby="faq-question-2" hidden><p>Anyone with a creative skill to share, from singers, dancers, and actors to hosts, home chefs, and photographers, at any stage of their journey.</p></div>
+          </article>
+          <article class="faq-item faq-pink">
+            <h3><button class="faq-toggle" id="faq-question-3" type="button" aria-expanded="false" aria-controls="faq-answer-3" data-faq-toggle><span>How do I get featured?</span><span class="faq-chevron material-symbols-outlined" aria-hidden="true">expand_more</span></button></h3>
+            <div class="faq-panel" id="faq-answer-3" role="region" aria-labelledby="faq-question-3" hidden><p>Upload clear clips or photos and tag your main categories. Strong, authentic work gives organisers a better feel for your craft.</p></div>
+          </article>
+          <article class="faq-item faq-blue">
+            <h3><button class="faq-toggle" id="faq-question-4" type="button" aria-expanded="false" aria-controls="faq-answer-4" data-faq-toggle><span>How do organisers reach out?</span><span class="faq-chevron material-symbols-outlined" aria-hidden="true">expand_more</span></button></h3>
+            <div class="faq-panel" id="faq-answer-4" role="region" aria-labelledby="faq-question-4" hidden><p>Organisers can contact you about a project using the details on your profile. You choose which opportunities feel right for you.</p></div>
+          </article>
+          <article class="faq-item faq-yellow">
+            <h3><button class="faq-toggle" id="faq-question-5" type="button" aria-expanded="false" aria-controls="faq-answer-5" data-faq-toggle><span>Do I need professional studio equipment?</span><span class="faq-chevron material-symbols-outlined" aria-hidden="true">expand_more</span></button></h3>
+            <div class="faq-panel" id="faq-answer-5" role="region" aria-labelledby="faq-question-5" hidden><p>Not at all. A clear phone recording in good light is plenty to show your energy, voice, or craft.</p></div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section id="talents" class="talents-section" aria-labelledby="talents-heading">
+      <div class="talents-inner page-width">
+        <header class="talents-intro">
+          <h2 id="talents-heading">Talents</h2>
+          <p>Meet emerging singers, dancers, actors, anchors, and photographers across India.</p>
+        </header>
+        <div class="talent-filters" data-filter-group="#talents-grid" role="group" aria-label="Filter talents by skill">
+          <button class="filter-chip" type="button" data-filter="All" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-filter="Singing" aria-pressed="false">Singing</button>
+          <button class="filter-chip" type="button" data-filter="Dancing" aria-pressed="false">Dancing</button>
+          <button class="filter-chip" type="button" data-filter="Acting" aria-pressed="false">Acting</button>
+          <button class="filter-chip" type="button" data-filter="Anchoring" aria-pressed="false">Anchoring</button>
+          <button class="filter-chip" type="button" data-filter="Photography" aria-pressed="false">Photography</button>
+        </div>
+        <div id="talents-grid" class="talents-grid" aria-live="polite"></div>
+      </div>
+    </section>
+    <section id="opportunities" class="opportunities-section" aria-labelledby="opportunities-heading">
+      <div class="opportunities-inner page-width">
+        <header class="opportunities-intro">
+          <h2 id="opportunities-heading">Opportunities</h2>
+          <p>Browse open auditions, competitions, and live creative events across India, newest first.</p>
+        </header>
+        <div class="opportunity-filters" data-filter-group="#opportunities-list" role="group" aria-label="Filter opportunities by type">
+          <button class="filter-chip" type="button" data-filter="All" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-filter="Audition" aria-pressed="false">Audition</button>
+          <button class="filter-chip" type="button" data-filter="Competition" aria-pressed="false">Competition</button>
+          <button class="filter-chip" type="button" data-filter="Event" aria-pressed="false">Event</button>
+        </div>
+        <div id="opportunities-list" class="opportunity-list" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer home-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-brand-column">
+          <a class="footer-brand" href="#home"><span class="footer-brand-mark material-symbols-outlined" aria-hidden="true">auto_awesome</span><span>TalentBridge</span></a>
+          <p>Discover hidden talent</p>
+          <div class="footer-stickers" aria-hidden="true"><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">favorite</span><span class="material-symbols-outlined">auto_awesome</span></div>
+        </div>
+        <div><h2>Quick links</h2><ul class="footer-list"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#talents">Talent</a></li><li><a href="#opportunities">Opportunities</a></li></ul></div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="mailto:support@talentbridge.in">support@talentbridge.in</a>
+          <a class="footer-contact" href="https://wa.me/?text=Hello%20TalentBridge%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">chat</span>Chat on WhatsApp</a>
+          <div class="footer-socials" aria-label="Social media">
+            <a class="social-instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a class="social-youtube" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            <a class="social-linkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          </div>
+        </div>
+        <div><h2>Legal</h2><ul class="footer-list"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+      </div>
+      <p class="removal-note">To request removal of a profile, email us at <a href="mailto:support@talentbridge.in">support@talentbridge.in</a></p>
+      <p class="copyright">© 2026 TalentBridge. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
